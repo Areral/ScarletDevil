@@ -1,31 +1,33 @@
 {
   "https://raw.githubusercontent.com/sakha1370/OpenRay/refs/heads/main/output/all_valid_proxies.txt": {
-    "total_parsed": 3923951,
-    "total_alive": 198355,
-    "last_check": 1798547108.5597436,
+    "total_parsed": 3928845,
+    "total_alive": 198946,
+    "last_check": 1798583129.4990098,
     "consecutive_failures": 0,
-    "last_success": 1798547108.5597436
+    "last_success": 1798583129.4990098
   },
   "https://raw.githubusercontent.com/free18/v2ray/refs/heads/main/v.txt": {
-    "total_parsed": 96137,
+    "total_parsed": 96139,
     "total_alive": 3534,
-    "last_check": 1798547108.559764,
-    "consecutive_failures": 4,
-    "last_success": 1797786821.2914233
+    "last_check": 1798583129.4990294,
+    "consecutive_failures": 5,
+    "last_success": 1797786821.2914233,
+    "excluded_until": 1798669529.4990294
   },
   "https://raw.githubusercontent.com/wuqb2i4f/xray-config-toolkit/main/output/base64/mix-uri": {
-    "total_parsed": 70810,
-    "total_alive": 6261,
-    "last_check": 1798547108.559768,
+    "total_parsed": 70830,
+    "total_alive": 6264,
+    "last_check": 1798583129.4993858,
     "consecutive_failures": 0,
-    "last_success": 1798547108.559768
+    "last_success": 1798583129.4993858
   },
   "https://raw.githubusercontent.com/MahsaNetConfigTopic/config/refs/heads/main/xray_final.txt": {
     "total_parsed": 16235,
     "total_alive": 1031,
-    "last_check": 1798547108.5597723,
-    "consecutive_failures": 4,
-    "last_success": 1785086621.182333
+    "last_check": 1798583129.4993904,
+    "consecutive_failures": 5,
+    "last_success": 1785086621.182333,
+    "excluded_until": 1798669529.4993904
   },
   "https://raw.githubusercontent.com/Hidashimora/free-vpn-anti-rkn/main/configs/1.2.txt": {
     "total_parsed": 33839,
@@ -38,293 +40,314 @@
   "https://raw.githubusercontent.com/LimeHi/LimeVPN/refs/heads/main/LimeVPN.txt": {
     "total_parsed": 9450,
     "total_alive": 1310,
-    "last_check": 1798547108.5597732,
-    "consecutive_failures": 4,
-    "last_success": 1786627988.2096226
+    "last_check": 1798583129.499542,
+    "consecutive_failures": 5,
+    "last_success": 1786627988.2096226,
+    "excluded_until": 1798669529.499542
   },
   "https://raw.githubusercontent.com/mheidari98/.proxy/refs/heads/main/vless": {
-    "total_parsed": 3025115,
-    "total_alive": 22648,
-    "last_check": 1798547108.5597744,
+    "total_parsed": 3028307,
+    "total_alive": 22731,
+    "last_check": 1798583129.4996774,
     "consecutive_failures": 0,
-    "last_success": 1798547108.5597744
+    "last_success": 1798583129.4996774
   },
   "https://raw.githubusercontent.com/V2RayRoot/V2RayConfig/refs/heads/main/Config/trojan.txt": {
-    "total_parsed": 9317,
+    "total_parsed": 9340,
     "total_alive": 122,
-    "last_check": 1798547108.5597763,
-    "consecutive_failures": 4,
-    "last_success": 1785481686.9791381
+    "last_check": 1798583129.4996815,
+    "consecutive_failures": 5,
+    "last_success": 1785481686.9791381,
+    "excluded_until": 1798669529.4996815
   },
   "https://raw.githubusercontent.com/V2RayRoot/V2RayConfig/refs/heads/main/Config/vmess.txt": {
-    "total_parsed": 2248,
+    "total_parsed": 2253,
     "total_alive": 102,
-    "last_check": 1798547108.55978,
-    "consecutive_failures": 4,
-    "last_success": 1791331088.834896
+    "last_check": 1798583129.4998097,
+    "consecutive_failures": 5,
+    "last_success": 1791331088.834896,
+    "excluded_until": 1798669529.4998097
   },
   "https://raw.githubusercontent.com/V2RayRoot/V2RayConfig/refs/heads/main/Config/shadowsocks.txt": {
-    "total_parsed": 11600,
+    "total_parsed": 11614,
     "total_alive": 1462,
-    "last_check": 1798547108.5597832,
-    "consecutive_failures": 2,
+    "last_check": 1798583129.499959,
+    "consecutive_failures": 3,
     "last_success": 1795834397.1579401
   },
   "https://raw.githubusercontent.com/miladtahanian/V2RayCFGDumper/refs/heads/main/sub.txt": {
-    "total_parsed": 15663,
-    "total_alive": 830,
-    "last_check": 1798547108.5597847,
+    "total_parsed": 15733,
+    "total_alive": 846,
+    "last_check": 1798583129.499962,
     "consecutive_failures": 0,
-    "last_success": 1798547108.5597847
+    "last_success": 1798583129.499962
   },
   "https://gitverse.ru/api/repos/bywarm/rser/raw/branch/master/wl.txt": {
-    "total_parsed": 591025,
-    "total_alive": 183,
-    "last_check": 1798547108.5597866,
-    "consecutive_failures": 1,
-    "last_success": 1798513773.5001915
+    "total_parsed": 591471,
+    "total_alive": 184,
+    "last_check": 1798583129.4999647,
+    "consecutive_failures": 0,
+    "last_success": 1798583129.4999647
   },
   "https://wlrus.lol/confs/wl.txt": {
     "total_parsed": 6067,
     "total_alive": 2,
-    "last_check": 1798547108.5597882,
-    "consecutive_failures": 4,
-    "last_success": 1781532699.0387135
+    "last_check": 1798583129.5000968,
+    "consecutive_failures": 5,
+    "last_success": 1781532699.0387135,
+    "excluded_until": 1798669529.5000968
   },
   "https://raw.githubusercontent.com/Pawdroid/Free-servers/refs/heads/main/sub": {
     "total_parsed": 1695,
     "total_alive": 235,
-    "last_check": 1798547108.5597894,
-    "consecutive_failures": 2,
+    "last_check": 1798583129.5002162,
+    "consecutive_failures": 3,
     "last_success": 1798484546.4294088
   },
   "https://nowmeow.pw/8ybBd3fdCAQ6Ew5H0d66Y1hMbh63GpKUtEXQClIu/whitelist": {
     "total_parsed": 3736,
     "total_alive": 43,
-    "last_check": 1798547108.5597913,
-    "consecutive_failures": 2,
+    "last_check": 1798583129.5002203,
+    "consecutive_failures": 3,
     "last_success": 1794853330.4713862
   },
   "https://raw.githubusercontent.com/zieng2/wl/main/vless_universal.txt": {
-    "total_parsed": 43504,
+    "total_parsed": 43505,
     "total_alive": 1615,
-    "last_check": 1798547108.559793,
-    "consecutive_failures": 2,
+    "last_check": 1798583129.500223,
+    "consecutive_failures": 3,
     "last_success": 1797827744.0952609
   },
   "https://raw.githubusercontent.com/Hidashimora/free-vpn-anti-rkn/main/configs/1.txt": {
-    "total_parsed": 124578,
+    "total_parsed": 124843,
     "total_alive": 9,
-    "last_check": 1798547108.5597951,
-    "consecutive_failures": 4,
-    "last_success": 1785359891.3133707
+    "last_check": 1798583129.500226,
+    "consecutive_failures": 5,
+    "last_success": 1785359891.3133707,
+    "excluded_until": 1798669529.500226
   },
   "https://subrostunnel.vercel.app/gen.txt": {
-    "total_parsed": 30920,
+    "total_parsed": 30921,
     "total_alive": 2306,
-    "last_check": 1798547108.5597968,
-    "consecutive_failures": 4,
-    "last_success": 1798404132.187776
+    "last_check": 1798583129.500345,
+    "consecutive_failures": 5,
+    "last_success": 1798404132.187776,
+    "excluded_until": 1798669529.500345
   },
   "https://raw.githubusercontent.com/roosterkid/openproxylist/refs/heads/main/V2RAY_RAW.txt": {
-    "total_parsed": 18591,
-    "total_alive": 3628,
-    "last_check": 1798547108.5597975,
+    "total_parsed": 18706,
+    "total_alive": 3657,
+    "last_check": 1798583129.5004601,
     "consecutive_failures": 0,
-    "last_success": 1798547108.5597975
+    "last_success": 1798583129.5004601
   },
   "https://raw.githubusercontent.com/V2RayRoot/V2RayConfig/refs/heads/main/Config/vless.txt": {
-    "total_parsed": 60868,
+    "total_parsed": 61030,
     "total_alive": 82,
-    "last_check": 1798547108.5597985,
-    "consecutive_failures": 4,
-    "last_success": 1789722783.7926416
+    "last_check": 1798583129.5004623,
+    "consecutive_failures": 5,
+    "last_success": 1789722783.7926416,
+    "excluded_until": 1798669529.5004623
   },
   "https://raw.githubusercontent.com/expressalaki/ExpressVPN/refs/heads/main/3.txt": {
     "total_parsed": 28745,
     "total_alive": 560,
-    "last_check": 1798547108.5597997,
-    "consecutive_failures": 4,
-    "last_success": 1781129991.7606807
+    "last_check": 1798583129.5006182,
+    "consecutive_failures": 5,
+    "last_success": 1781129991.7606807,
+    "excluded_until": 1798669529.5006182
   },
   "https://raw.githubusercontent.com/AvenCores/goida-vpn-configs/refs/heads/main/githubmirror/26.txt": {
     "total_parsed": 1691666,
     "total_alive": 1832,
-    "last_check": 1798547108.5598004,
-    "consecutive_failures": 4,
-    "last_success": 1790242004.9723063
+    "last_check": 1798583129.5007339,
+    "consecutive_failures": 5,
+    "last_success": 1790242004.9723063,
+    "excluded_until": 1798669529.5007339
   },
   "https://raw.githubusercontent.com/mohamadfg-dev/telegram-v2ray-configs-collector/refs/heads/main/category/vless.txt": {
-    "total_parsed": 48243,
+    "total_parsed": 48344,
     "total_alive": 26,
-    "last_check": 1798547108.5598016,
-    "consecutive_failures": 1,
+    "last_check": 1798583129.5008435,
+    "consecutive_failures": 2,
     "last_success": 1796761560.9400737
   },
   "https://raw.githubusercontent.com/miladtahanian/Config-Collector/refs/heads/main/mixed_iran.txt": {
-    "total_parsed": 82975,
-    "total_alive": 1351,
-    "last_check": 1798547108.5598037,
+    "total_parsed": 83064,
+    "total_alive": 1366,
+    "last_check": 1798583129.5008461,
     "consecutive_failures": 0,
-    "last_success": 1798547108.5598037
+    "last_success": 1798583129.5008461
   },
   "https://raw.githubusercontent.com/whoahaow/rjsxrd/refs/heads/main/githubmirror/bypass/bypass-all.txt": {
-    "total_parsed": 121341,
-    "total_alive": 12730,
-    "last_check": 1798547108.5598052,
+    "total_parsed": 121737,
+    "total_alive": 12823,
+    "last_check": 1798583129.500851,
     "consecutive_failures": 0,
-    "last_success": 1798547108.5598052
+    "last_success": 1798583129.500851
   },
   "https://raw.githubusercontent.com/igareck/vpn-configs-for-russia/refs/heads/main/BLACK_VLESS_RUS_mobile.txt": {
-    "total_parsed": 20116,
-    "total_alive": 1813,
-    "last_check": 1798547108.559807,
-    "consecutive_failures": 1,
-    "last_success": 1798513773.5004153
+    "total_parsed": 20119,
+    "total_alive": 1814,
+    "last_check": 1798583129.5008535,
+    "consecutive_failures": 0,
+    "last_success": 1798583129.5008535
   },
   "https://gitverse.ru/api/repos/bywarm/rser/raw/branch/master/black.txt": {
-    "total_parsed": 2382530,
-    "total_alive": 18206,
-    "last_check": 1798547108.5598083,
+    "total_parsed": 2385689,
+    "total_alive": 18381,
+    "last_check": 1798583129.500965,
     "consecutive_failures": 0,
-    "last_success": 1798547108.5598083
+    "last_success": 1798583129.500965
   },
   "https://github.com/Epodonios/v2ray-configs/raw/main/Splitted-By-Protocol/trojan.txt": {
     "total_parsed": 7355,
     "total_alive": 143,
-    "last_check": 1798547108.5598092,
-    "consecutive_failures": 4,
-    "last_success": 1791827304.2658427
+    "last_check": 1798583129.500967,
+    "consecutive_failures": 5,
+    "last_success": 1791827304.2658427,
+    "excluded_until": 1798669529.500967
   },
   "https://raw.githubusercontent.com/sevcator/5ubscrpt10n/main/protocols/vl.txt": {
-    "total_parsed": 49187578,
+    "total_parsed": 49254189,
     "total_alive": 20931,
-    "last_check": 1798547108.5598104,
-    "consecutive_failures": 1,
+    "last_check": 1798583129.5010695,
+    "consecutive_failures": 2,
     "last_success": 1798513773.5005739
   },
   "https://raw.githubusercontent.com/shabane/kamaji/master/hub/merged.txt": {
-    "total_parsed": 4266618,
-    "total_alive": 7952,
-    "last_check": 1798547108.559811,
+    "total_parsed": 4269386,
+    "total_alive": 7978,
+    "last_check": 1798583129.5010717,
     "consecutive_failures": 0,
-    "last_success": 1798547108.559811
+    "last_success": 1798583129.5010717
   },
   "https://raw.githubusercontent.com/sevcator/5ubscrpt10n/main/protocols/tr.txt": {
-    "total_parsed": 19230230,
+    "total_parsed": 19259258,
     "total_alive": 13453,
-    "last_check": 1798547108.5598128,
-    "consecutive_failures": 3,
+    "last_check": 1798583129.5010736,
+    "consecutive_failures": 4,
     "last_success": 1793221858.3222947
   },
   "https://raw.githubusercontent.com/mohamadfg-dev/telegram-v2ray-configs-collector/refs/heads/main/category/trojan.txt": {
-    "total_parsed": 136,
+    "total_parsed": 137,
     "total_alive": 7,
-    "last_check": 1798547108.559814,
-    "consecutive_failures": 4,
-    "last_success": 1793200533.1671584
+    "last_check": 1798583129.5010755,
+    "consecutive_failures": 5,
+    "last_success": 1793200533.1671584,
+    "excluded_until": 1798669529.5010755
   },
   "https://raw.githubusercontent.com/zieng2/wl/main/vless_lite.txt": {
     "total_parsed": 315,
     "total_alive": 7,
-    "last_check": 1798547108.5598154,
-    "consecutive_failures": 4,
-    "last_success": 1795681189.0666344
+    "last_check": 1798583129.5012248,
+    "consecutive_failures": 5,
+    "last_success": 1795681189.0666344,
+    "excluded_until": 1798669529.5012248
   },
   "https://raw.githubusercontent.com/CidVpn/cid-vpn-config/refs/heads/main/general.txt": {
-    "total_parsed": 83070,
+    "total_parsed": 83253,
     "total_alive": 0,
-    "last_check": 1798547108.5598161,
-    "consecutive_failures": 4
+    "last_check": 1798583129.5013354,
+    "consecutive_failures": 5,
+    "excluded_until": 1798669529.5013354
   },
   "https://raw.githubusercontent.com/sevcator/5ubscrpt10n/main/protocols/ss.txt": {
-    "total_parsed": 4238348,
+    "total_parsed": 4245160,
     "total_alive": 1907,
-    "last_check": 1798547108.5598183,
-    "consecutive_failures": 4,
-    "last_success": 1796538261.5569825
+    "last_check": 1798583129.5014465,
+    "consecutive_failures": 5,
+    "last_success": 1796538261.5569825,
+    "excluded_until": 1798669529.5014465
   },
   "https://raw.githubusercontent.com/Epodonios/v2ray-configs/main/All_Configs_Sub.txt": {
     "total_parsed": 22301,
     "total_alive": 219,
-    "last_check": 1798547108.5598192,
-    "consecutive_failures": 4,
-    "last_success": 1793162115.4548337
+    "last_check": 1798583129.5015876,
+    "consecutive_failures": 5,
+    "last_success": 1793162115.4548337,
+    "excluded_until": 1798669529.5015876
   },
   "https://raw.githubusercontent.com/MhdiTaheri/V2rayCollector/refs/heads/main/sub/mix": {
-    "total_parsed": 15848,
-    "total_alive": 93,
-    "last_check": 1798547108.55982,
-    "consecutive_failures": 1,
-    "last_success": 1798513773.500783
+    "total_parsed": 15894,
+    "total_alive": 94,
+    "last_check": 1798583129.5016997,
+    "consecutive_failures": 0,
+    "last_success": 1798583129.5016997
   },
   "https://wlrus.lol/confs/merged.txt": {
     "total_parsed": 3254,
     "total_alive": 0,
-    "last_check": 1798547108.5598207,
-    "consecutive_failures": 4
+    "last_check": 1798583129.5018058,
+    "consecutive_failures": 5,
+    "excluded_until": 1798669529.5018058
   },
   "https://raw.githubusercontent.com/mohamadfg-dev/telegram-v2ray-configs-collector/refs/heads/main/category/vmess.txt": {
-    "total_parsed": 933,
+    "total_parsed": 939,
     "total_alive": 15,
-    "last_check": 1798547108.5598214,
-    "consecutive_failures": 2,
+    "last_check": 1798583129.5019124,
+    "consecutive_failures": 3,
     "last_success": 1798484546.4297085
   },
   "https://raw.githubusercontent.com/youfoundamin/V2rayCollector/main/mixed_iran.txt": {
-    "total_parsed": 10466,
+    "total_parsed": 10518,
     "total_alive": 7,
-    "last_check": 1798547108.5598223,
-    "consecutive_failures": 2,
+    "last_check": 1798583129.501915,
+    "consecutive_failures": 3,
     "last_success": 1793992738.3629985
   },
   "https://raw.githubusercontent.com/terik21/HiddifySubs-VlessKeys/refs/heads/main/1Mond": {
     "total_parsed": 162,
     "total_alive": 3,
-    "last_check": 1798547108.559823,
-    "consecutive_failures": 4,
-    "last_success": 1782202030.3318877
+    "last_check": 1798583129.501916,
+    "consecutive_failures": 5,
+    "last_success": 1782202030.3318877,
+    "excluded_until": 1798669529.501916
   },
   "https://raw.githubusercontent.com/acymz/AutoVPN/refs/heads/main/data/V2.txt": {
-    "total_parsed": 16407,
-    "total_alive": 1341,
-    "last_check": 1798547108.5598235,
-    "consecutive_failures": 1,
-    "last_success": 1798513773.5007908
+    "total_parsed": 16428,
+    "total_alive": 1343,
+    "last_check": 1798583129.5020213,
+    "consecutive_failures": 0,
+    "last_success": 1798583129.5020213
   },
   "https://raw.githubusercontent.com/LalatinaHub/Mineral/refs/heads/master/result/nodes": {
-    "total_parsed": 1325462,
-    "total_alive": 910,
-    "last_check": 1798547108.5598247,
+    "total_parsed": 1331927,
+    "total_alive": 945,
+    "last_check": 1798583129.5021257,
     "consecutive_failures": 0,
-    "last_success": 1798547108.5598247
+    "last_success": 1798583129.5021257
   },
   "https://livpn.atwebpages.com/sub.php?token=3b4cbb400a537740": {
     "total_parsed": 0,
     "total_alive": 0,
-    "last_check": 1798547108.5598261,
-    "consecutive_failures": 4
+    "last_check": 1798583129.5021281,
+    "consecutive_failures": 5,
+    "excluded_until": 1798669529.5021281
   },
   "https://raw.githubusercontent.com/shabane/kamaji/master/hub/tested/merged.txt": {
-    "total_parsed": 53335,
+    "total_parsed": 53419,
     "total_alive": 3,
-    "last_check": 1798547108.5598266,
-    "consecutive_failures": 4,
-    "last_success": 1781151271.1563277
+    "last_check": 1798583129.50223,
+    "consecutive_failures": 5,
+    "last_success": 1781151271.1563277,
+    "excluded_until": 1798669529.50223
   },
   "https://raw.githubusercontent.com/nikita29a/FreeProxyList/refs/heads/main/mirror/23.txt": {
-    "total_parsed": 807497,
+    "total_parsed": 808976,
     "total_alive": 425,
-    "last_check": 1798547108.559828,
-    "consecutive_failures": 4,
-    "last_success": 1794700705.5294576
+    "last_check": 1798583129.5023308,
+    "consecutive_failures": 5,
+    "last_success": 1794700705.5294576,
+    "excluded_until": 1798669529.5023308
   },
   "https://raw.githubusercontent.com/MahanKenway/Freedom-V2Ray/main/configs/vmess_sub.txt": {
-    "total_parsed": 213784,
+    "total_parsed": 213912,
     "total_alive": 10,
-    "last_check": 1798547108.559829,
-    "consecutive_failures": 4,
-    "last_success": 1791285909.8124182
+    "last_check": 1798583129.5024185,
+    "consecutive_failures": 5,
+    "last_success": 1791285909.8124182,
+    "excluded_until": 1798669529.5024185
   },
   "https://raw.githubusercontent.com/barry-far/V2ray-Config/main/Splitted-By-Protocol/trojan.txt": {
     "total_parsed": 366,
@@ -337,16 +360,17 @@
   "https://raw.githubusercontent.com/F0rc3Run/F0rc3Run/main/splitted-by-protocol/vless.txt": {
     "total_parsed": 182,
     "total_alive": 4,
-    "last_check": 1798547108.5598304,
-    "consecutive_failures": 4,
-    "last_success": 1789663466.6838086
+    "last_check": 1798583129.5024931,
+    "consecutive_failures": 5,
+    "last_success": 1789663466.6838086,
+    "excluded_until": 1798669529.5024931
   },
   "https://raw.githubusercontent.com/Mahdi0024/ProxyCollector/master/sub/proxies.txt": {
-    "total_parsed": 16299,
-    "total_alive": 2680,
-    "last_check": 1798547108.5598319,
+    "total_parsed": 16950,
+    "total_alive": 2722,
+    "last_check": 1798583129.5026343,
     "consecutive_failures": 0,
-    "last_success": 1798547108.5598319
+    "last_success": 1798583129.5026343
   },
   "https://raw.githubusercontent.com/MahanKenway/Freedom-V2Ray/main/configs/trojan_sub.txt": {
     "total_parsed": 1538,
@@ -357,296 +381,323 @@
     "excluded_until": 1798600173.5011117
   },
   "https://raw.githubusercontent.com/slxkware/Vless-list/main/Black%20Vless.txt": {
-    "total_parsed": 682,
+    "total_parsed": 689,
     "total_alive": 12,
-    "last_check": 1798547108.5598328,
-    "consecutive_failures": 3,
+    "last_check": 1798583129.5026376,
+    "consecutive_failures": 4,
     "last_success": 1796370727.0009646
   },
   "https://raw.githubusercontent.com/snakem982/proxypool/main/source/v2ray-2.txt": {
-    "total_parsed": 9180,
-    "total_alive": 676,
-    "last_check": 1798547108.5598335,
+    "total_parsed": 9186,
+    "total_alive": 677,
+    "last_check": 1798583129.5026395,
     "consecutive_failures": 0,
-    "last_success": 1798547108.5598335
+    "last_success": 1798583129.5026395
   },
   "https://raw.githubusercontent.com/helptmoop/Free-Telegram-Proxies/main/global-iran-russia-proxies.txt": {
     "total_parsed": 0,
     "total_alive": 0,
-    "last_check": 1798547108.5598347,
-    "consecutive_failures": 4
+    "last_check": 1798583129.5026424,
+    "consecutive_failures": 5,
+    "excluded_until": 1798669529.5026424
   },
   "https://raw.githubusercontent.com/F0rc3Run/F0rc3Run/main/splitted-by-protocol/vmess.txt": {
-    "total_parsed": 2614,
-    "total_alive": 218,
-    "last_check": 1798547108.559836,
+    "total_parsed": 2636,
+    "total_alive": 223,
+    "last_check": 1798583129.5027368,
     "consecutive_failures": 0,
-    "last_success": 1798547108.559836
+    "last_success": 1798583129.5027368
   },
   "https://raw.githubusercontent.com/F0rc3Run/F0rc3Run/main/splitted-by-protocol/trojan.txt": {
     "total_parsed": 0,
     "total_alive": 0,
-    "last_check": 1798547108.5601099,
-    "consecutive_failures": 4
+    "last_check": 1798583129.5027397,
+    "consecutive_failures": 5,
+    "excluded_until": 1798669529.5027397
   },
   "https://raw.githubusercontent.com/slxkware/Vless-list/main/White%20Vless.txt": {
-    "total_parsed": 1014,
+    "total_parsed": 1015,
     "total_alive": 14,
-    "last_check": 1798547108.560111,
-    "consecutive_failures": 3,
+    "last_check": 1798583129.5028267,
+    "consecutive_failures": 4,
     "last_success": 1798434995.3390877
   },
   "https://raw.githubusercontent.com/MahanKenway/Freedom-V2Ray/main/configs/vless_sub.txt": {
     "total_parsed": 415,
     "total_alive": 2,
-    "last_check": 1798547108.5601115,
-    "consecutive_failures": 4,
-    "last_success": 1791331088.8391738
+    "last_check": 1798583129.502829,
+    "consecutive_failures": 5,
+    "last_success": 1791331088.8391738,
+    "excluded_until": 1798669529.502829
   },
   "https://raw.githubusercontent.com/Barabama/FreeNodes/main/nodes/nodev2ray.txt": {
-    "total_parsed": 43921,
-    "total_alive": 3498,
-    "last_check": 1798547108.5601122,
+    "total_parsed": 44386,
+    "total_alive": 3556,
+    "last_check": 1798583129.5029147,
     "consecutive_failures": 0,
-    "last_success": 1798547108.5601122
+    "last_success": 1798583129.5029147
   },
   "https://raw.githubusercontent.com/xyfqzy/free-nodes/main/nodes/vless.txt": {
     "total_parsed": 189207,
     "total_alive": 0,
-    "last_check": 1798547108.560114,
-    "consecutive_failures": 4
+    "last_check": 1798583129.502917,
+    "consecutive_failures": 5,
+    "excluded_until": 1798669529.502917
   },
   "https://raw.githubusercontent.com/F0rc3Run/F0rc3Run/main/Best-Results/sub.txt": {
-    "total_parsed": 4504,
-    "total_alive": 571,
-    "last_check": 1798547108.5601144,
+    "total_parsed": 4524,
+    "total_alive": 576,
+    "last_check": 1798583129.5030036,
     "consecutive_failures": 0,
-    "last_success": 1798547108.5601144
+    "last_success": 1798583129.5030036
   },
   "https://raw.githubusercontent.com/xyfqzy/free-nodes/main/nodes/trojan.txt": {
     "total_parsed": 35296,
     "total_alive": 0,
-    "last_check": 1798547108.5604196,
-    "consecutive_failures": 4
+    "last_check": 1798583129.503007,
+    "consecutive_failures": 5,
+    "excluded_until": 1798669529.503007
   },
   "https://raw.githubusercontent.com/igareck/vpn-configs-for-russia/refs/heads/main/Vless-Reality-White-Lists-Rus-Mobile.txt": {
     "total_parsed": 1773,
     "total_alive": 120,
-    "last_check": 1798547108.5604212,
-    "consecutive_failures": 4,
-    "last_success": 1797985680.6494641
+    "last_check": 1798583129.5030885,
+    "consecutive_failures": 5,
+    "last_success": 1797985680.6494641,
+    "excluded_until": 1798669529.5030885
   },
   "https://raw.githubusercontent.com/barry-far/V2ray-Config/main/All_Configs_Sub.txt": {
-    "total_parsed": 7365,
-    "total_alive": 196,
-    "last_check": 1798547108.5604227,
-    "consecutive_failures": 4,
-    "last_success": 1798404132.188038
+    "total_parsed": 7394,
+    "total_alive": 201,
+    "last_check": 1798583129.5031672,
+    "consecutive_failures": 0,
+    "last_success": 1798583129.5031672
   },
   "https://raw.githubusercontent.com/barry-far/V2ray-Config/main/Splitted-By-Protocol/vless.txt": {
     "total_parsed": 1009,
     "total_alive": 16,
-    "last_check": 1798547108.5604234,
-    "consecutive_failures": 4,
-    "last_success": 1790801893.647255
+    "last_check": 1798583129.5032554,
+    "consecutive_failures": 5,
+    "last_success": 1790801893.647255,
+    "excluded_until": 1798669529.5032554
   },
   "https://raw.githubusercontent.com/MahanKenway/Freedom-V2Ray/main/configs/mix_sub.txt": {
-    "total_parsed": 77132,
+    "total_parsed": 77136,
     "total_alive": 22,
-    "last_check": 1798547108.5604246,
-    "consecutive_failures": 1,
+    "last_check": 1798583129.5033293,
+    "consecutive_failures": 2,
     "last_success": 1798513773.5014439
   },
   "https://raw.githubusercontent.com/MahanKenway/Freedom-V2Ray/main/configs/ss_sub.txt": {
     "total_parsed": 82,
     "total_alive": 3,
-    "last_check": 1798547108.5604262,
-    "consecutive_failures": 4,
-    "last_success": 1791001652.884092
+    "last_check": 1798583129.5033317,
+    "consecutive_failures": 5,
+    "last_success": 1791001652.884092,
+    "excluded_until": 1798669529.5033317
   },
   "https://raw.githubusercontent.com/xyfqzy/free-nodes/main/nodes/v2ray.txt": {
     "total_parsed": 44636,
     "total_alive": 0,
-    "last_check": 1798547108.5604272,
-    "consecutive_failures": 4
+    "last_check": 1798583129.503411,
+    "consecutive_failures": 5,
+    "excluded_until": 1798669529.503411
   },
   "https://raw.githubusercontent.com/xyfqzy/free-nodes/main/nodes/vmess.txt": {
     "total_parsed": 0,
     "total_alive": 0,
-    "last_check": 1798547108.5604284,
-    "consecutive_failures": 4
+    "last_check": 1798583129.5034823,
+    "consecutive_failures": 5,
+    "excluded_until": 1798669529.5034823
   },
   "https://raw.githubusercontent.com/F0rc3Run/F0rc3Run/main/splitted-by-protocol/shadowsocks.txt": {
     "total_parsed": 420,
     "total_alive": 13,
-    "last_check": 1798547108.560429,
-    "consecutive_failures": 4,
-    "last_success": 1793421410.8048458
+    "last_check": 1798583129.5036032,
+    "consecutive_failures": 5,
+    "last_success": 1793421410.8048458,
+    "excluded_until": 1798669529.5036032
   },
   "https://raw.githubusercontent.com/barry-far/V2ray-Config/main/Splitted-By-Protocol/vmess.txt": {
     "total_parsed": 98,
     "total_alive": 2,
-    "last_check": 1798547108.56043,
-    "consecutive_failures": 2,
+    "last_check": 1798583129.5036814,
+    "consecutive_failures": 3,
     "last_success": 1794374334.269565
   },
   "https://raw.githubusercontent.com/awesome-vpn/awesome-vpn/master/all": {
-    "total_parsed": 1534,
+    "total_parsed": 1535,
     "total_alive": 293,
-    "last_check": 1798547108.5604308,
-    "consecutive_failures": 3,
+    "last_check": 1798583129.5036829,
+    "consecutive_failures": 4,
     "last_success": 1798261598.9037719
   },
   "https://raw.githubusercontent.com/wenxig/dongtai-sub/main/data/sub.txt": {
-    "total_parsed": 1170,
+    "total_parsed": 1172,
     "total_alive": 22,
-    "last_check": 1798547108.5604322,
-    "consecutive_failures": 4,
-    "last_success": 1782830306.7905343
+    "last_check": 1798583129.5036867,
+    "consecutive_failures": 5,
+    "last_success": 1782830306.7905343,
+    "excluded_until": 1798669529.5036867
   },
   "https://raw.githubusercontent.com/Barabama/FreeNodes/main/nodes/nodefree.txt": {
     "total_parsed": 1067,
     "total_alive": 0,
-    "last_check": 1798547108.5604336,
-    "consecutive_failures": 4
+    "last_check": 1798583129.503763,
+    "consecutive_failures": 5,
+    "excluded_until": 1798669529.503763
   },
   "https://raw.githubusercontent.com/Barabama/FreeNodes/main/nodes/v2rayshare.txt": {
     "total_parsed": 0,
     "total_alive": 0,
-    "last_check": 1798547108.5604346,
-    "consecutive_failures": 4
+    "last_check": 1798583129.5038476,
+    "consecutive_failures": 5,
+    "excluded_until": 1798669529.5038476
   },
   "https://raw.githubusercontent.com/Barabama/FreeNodes/main/nodes/wenode.txt": {
     "total_parsed": 0,
     "total_alive": 0,
-    "last_check": 1798547108.5604355,
-    "consecutive_failures": 4
+    "last_check": 1798583129.5039318,
+    "consecutive_failures": 5,
+    "excluded_until": 1798669529.5039318
   },
   "https://raw.githubusercontent.com/MatinGhanbari/v2ray-configs/main/subscriptions/base64/all_sub.txt": {
-    "total_parsed": 322434,
-    "total_alive": 1050,
-    "last_check": 1798547108.560437,
+    "total_parsed": 322669,
+    "total_alive": 1051,
+    "last_check": 1798583129.5040069,
     "consecutive_failures": 0,
-    "last_success": 1798547108.560437
+    "last_success": 1798583129.5040069
   },
   "https://raw.githubusercontent.com/xyfqzy/free-nodes/main/nodes/shadowsocks.txt": {
     "total_parsed": 15886,
     "total_alive": 11,
-    "last_check": 1798547108.560439,
-    "consecutive_failures": 4,
-    "last_success": 1781871745.9484782
+    "last_check": 1798583129.5040104,
+    "consecutive_failures": 5,
+    "last_success": 1781871745.9484782,
+    "excluded_until": 1798669529.5040104
   },
   "https://raw.githubusercontent.com/F0rc3Run/F0rc3Run/main/splitted-by-country/Russia.txt": {
     "total_parsed": 7,
     "total_alive": 0,
-    "last_check": 1798547108.56044,
-    "consecutive_failures": 4
+    "last_check": 1798583129.5040855,
+    "consecutive_failures": 5,
+    "excluded_until": 1798669529.5040855
   },
   "https://raw.githubusercontent.com/Barabama/FreeNodes/main/nodes/blues.txt": {
     "total_parsed": 15451,
     "total_alive": 0,
-    "last_check": 1798547108.5604408,
-    "consecutive_failures": 4
+    "last_check": 1798583129.5041595,
+    "consecutive_failures": 5,
+    "excluded_until": 1798669529.5041595
   },
   "https://etoneya.su/1": {
-    "total_parsed": 289784,
-    "total_alive": 15388,
-    "last_check": 1798547108.5604415,
+    "total_parsed": 290102,
+    "total_alive": 15390,
+    "last_check": 1798583129.5042446,
     "consecutive_failures": 0,
-    "last_success": 1798547108.5604415
+    "last_success": 1798583129.5042446
   },
   "https://wlrus.lol/confs/selected.txt": {
     "total_parsed": 70,
     "total_alive": 0,
-    "last_check": 1798547108.5604434,
-    "consecutive_failures": 4
+    "last_check": 1798583129.5042472,
+    "consecutive_failures": 5,
+    "excluded_until": 1798669529.5042472
   },
   "https://raw.githubusercontent.com/kort0881/vpn-checker-backend/main/checked/RU_Best/ru_white_all_WHITE.txt": {
     "total_parsed": 399387,
     "total_alive": 794,
-    "last_check": 1798547108.5604448,
-    "consecutive_failures": 4,
-    "last_success": 1797761617.1856968
+    "last_check": 1798583129.5043395,
+    "consecutive_failures": 5,
+    "last_success": 1797761617.1856968,
+    "excluded_until": 1798669529.5043395
   },
   "https://raw.githubusercontent.com/Kirill39127/-my-sub/refs/heads/main/sub.txt": {
     "total_parsed": 880,
     "total_alive": 0,
-    "last_check": 1798547108.5604463,
-    "consecutive_failures": 4
+    "last_check": 1798583129.5044343,
+    "consecutive_failures": 5,
+    "excluded_until": 1798669529.5044343
   },
   "https://raw.githubusercontent.com/Ilyacom4ik/free-v2ray-2026/main/subscriptions/FreeCFGHub1.txt": {
-    "total_parsed": 6018,
+    "total_parsed": 6047,
     "total_alive": 70,
-    "last_check": 1798547108.5604477,
-    "consecutive_failures": 2,
+    "last_check": 1798583129.5045607,
+    "consecutive_failures": 3,
     "last_success": 1797689726.634721
   },
   "https://raw.githubusercontent.com/Maskkost93/kizyak-vpn-4.0/refs/heads/main/kizyakbeta6BL.txt?": {
     "total_parsed": 2235,
     "total_alive": 301,
-    "last_check": 1798547108.5604496,
-    "consecutive_failures": 4,
-    "last_success": 1796292868.6883163
+    "last_check": 1798583129.5045667,
+    "consecutive_failures": 5,
+    "last_success": 1796292868.6883163,
+    "excluded_until": 1798669529.5045667
   },
   "https://raw.githubusercontent.com/Maskkost93/kizyak-vpn-4.0/refs/heads/main/kizyakbeta6.txt": {
     "total_parsed": 791,
     "total_alive": 13,
-    "last_check": 1798547108.560452,
-    "consecutive_failures": 4,
-    "last_success": 1792226376.6906369
+    "last_check": 1798583129.5046473,
+    "consecutive_failures": 5,
+    "last_success": 1792226376.6906369,
+    "excluded_until": 1798669529.5046473
   },
   "https://raw.githubusercontent.com/kort0881/vpn-checker-backend/refs/heads/main/checked/RU_Best/ru_white_all_WHITE.txt": {
     "total_parsed": 12558,
     "total_alive": 44,
-    "last_check": 1798547108.5604534,
-    "consecutive_failures": 3,
+    "last_check": 1798583129.5047224,
+    "consecutive_failures": 4,
     "last_success": 1794114359.1034555
   },
   "https://raw.githubusercontent.com/ByeWhiteLists/ByeWhiteLists2/refs/heads/main/ByeWhiteLists2.txt": {
-    "total_parsed": 47707,
+    "total_parsed": 47914,
     "total_alive": 0,
-    "last_check": 1798547108.5604544,
-    "consecutive_failures": 4
+    "last_check": 1798583129.5047243,
+    "consecutive_failures": 5,
+    "excluded_until": 1798669529.5047243
   },
   "https://alley.serv00.net/other": {
     "total_parsed": 11568,
     "total_alive": 768,
-    "last_check": 1798547108.5604577,
-    "consecutive_failures": 3,
+    "last_check": 1798583129.5047996,
+    "consecutive_failures": 4,
     "last_success": 1794757230.207349
   },
   "https://alley.serv00.net/youtube": {
     "total_parsed": 48,
     "total_alive": 0,
-    "last_check": 1798547108.5604603,
-    "consecutive_failures": 4
+    "last_check": 1798583129.5048018,
+    "consecutive_failures": 5,
+    "excluded_until": 1798669529.5048018
   },
   "https://github.com/ksenkovsolo/HardVPN-bypass-WhiteLists-/raw/refs/heads/main/vpn-lte/WHITELIST-ALL.txt": {
-    "total_parsed": 1599,
+    "total_parsed": 1612,
     "total_alive": 72,
-    "last_check": 1798547108.5604622,
-    "consecutive_failures": 1,
+    "last_check": 1798583129.5048761,
+    "consecutive_failures": 2,
     "last_success": 1798091961.7739596
   },
   "https://raw.githubusercontent.com/modrinthmodification-create/ownedvpn/main/subscription.txt": {
     "total_parsed": 1703,
     "total_alive": 126,
-    "last_check": 1798547108.560464,
-    "consecutive_failures": 4,
-    "last_success": 1791220425.0813968
+    "last_check": 1798583129.5048776,
+    "consecutive_failures": 5,
+    "last_success": 1791220425.0813968,
+    "excluded_until": 1798669529.5048776
   },
   "https://rostunnel.vercel.app/mega.txt": {
-    "total_parsed": 466140,
-    "total_alive": 1220,
-    "last_check": 1798547108.560465,
-    "consecutive_failures": 3,
-    "last_success": 1798434995.3392932
+    "total_parsed": 466210,
+    "total_alive": 1222,
+    "last_check": 1798583129.5049636,
+    "consecutive_failures": 0,
+    "last_success": 1798583129.5049636
   },
   "https://subrostunnel.vercel.app/wl.txt": {
     "total_parsed": 9675,
     "total_alive": 0,
-    "last_check": 1798547108.5604672,
-    "consecutive_failures": 4
+    "last_check": 1798583129.5050638,
+    "consecutive_failures": 5,
+    "excluded_until": 1798669529.5050638
   },
   "https://raw.githubusercontent.com/ShatakVPN/ConfigForge-V2Ray/main/configs/ru/vless.txt": {
     "total_parsed": 1208,
@@ -657,143 +708,161 @@
     "excluded_until": 1798600173.5016363
   },
   "https://raw.githubusercontent.com/luxxuria/harvester/refs/heads/main/non_ru.txt": {
-    "total_parsed": 4226,
+    "total_parsed": 4232,
     "total_alive": 410,
-    "last_check": 1798547108.5604684,
-    "consecutive_failures": 1,
+    "last_check": 1798583129.5051653,
+    "consecutive_failures": 2,
     "last_success": 1798513773.5017998
   },
   "https://ety.twinkvibe.gay/whitelist": {
     "total_parsed": 52,
     "total_alive": 0,
-    "last_check": 1798547108.560489,
-    "consecutive_failures": 4
+    "last_check": 1798583129.5051684,
+    "consecutive_failures": 5,
+    "excluded_until": 1798669529.5051684
   },
   "https://raw.githubusercontent.com/Temnuk/naabuzil/refs/heads/main/wifi": {
-    "total_parsed": 883,
+    "total_parsed": 886,
     "total_alive": 0,
-    "last_check": 1798547108.5604908,
-    "consecutive_failures": 4
+    "last_check": 1798583129.5052676,
+    "consecutive_failures": 5,
+    "excluded_until": 1798669529.5052676
   },
   "https://raw.githubusercontent.com/ewecrow78-gif/whitelist1/main/list.txt": {
     "total_parsed": 929,
     "total_alive": 10,
-    "last_check": 1798547108.5604923,
-    "consecutive_failures": 2,
+    "last_check": 1798583129.505371,
+    "consecutive_failures": 3,
     "last_success": 1793927461.0144813
   },
   "https://raw.githubusercontent.com/Temnuk/naabuzil/refs/heads/main/whitelist_full": {
     "total_parsed": 0,
     "total_alive": 0,
-    "last_check": 1798547108.5604932,
-    "consecutive_failures": 4
+    "last_check": 1798583129.505373,
+    "consecutive_failures": 5,
+    "excluded_until": 1798669529.505373
   },
   "https://mifa.world/vless": {
     "total_parsed": 0,
     "total_alive": 0,
-    "last_check": 1798547108.5604944,
-    "consecutive_failures": 4
+    "last_check": 1798583129.5054774,
+    "consecutive_failures": 5,
+    "excluded_until": 1798669529.5054774
   },
   "https://raw.githubusercontent.com/Sanuyyq/sub-storage1/refs/heads/main/bs.txt": {
-    "total_parsed": 419389,
+    "total_parsed": 420269,
     "total_alive": 0,
-    "last_check": 1798547108.5604956,
-    "consecutive_failures": 4
+    "last_check": 1798583129.5057824,
+    "consecutive_failures": 5,
+    "excluded_until": 1798669529.5057824
   },
   "https://raw.githubusercontent.com/btsk161/Freeinternet_byMygalaru.github.io/refs/heads/main/premium.txt": {
-    "total_parsed": 2474,
+    "total_parsed": 2483,
     "total_alive": 71,
-    "last_check": 1798547108.5604968,
-    "consecutive_failures": 1,
+    "last_check": 1798583129.506036,
+    "consecutive_failures": 2,
     "last_success": 1798091961.7739797
   },
   "https://raw.githubusercontent.com/gergew452/Generation-Liberty/refs/heads/main/githubmirror/best.txt": {
-    "total_parsed": 8170,
+    "total_parsed": 8187,
     "total_alive": 0,
-    "last_check": 1798547108.5605001,
-    "consecutive_failures": 4
+    "last_check": 1798583129.5060391,
+    "consecutive_failures": 5,
+    "excluded_until": 1798669529.5060391
   },
   "https://gitflic.ru/project/sigil/my-new-cool-project/blob/raw?file=whitelist": {
-    "total_parsed": 613,
+    "total_parsed": 617,
     "total_alive": 90,
-    "last_check": 1798547108.5605025,
-    "consecutive_failures": 4,
-    "last_success": 1790916260.8554642
+    "last_check": 1798583129.506156,
+    "consecutive_failures": 5,
+    "last_success": 1790916260.8554642,
+    "excluded_until": 1798669529.506156
   },
   "https://raw.githubusercontent.com/dequar/deqwl/refs/heads/main/deray.txt": {
     "total_parsed": 85,
     "total_alive": 0,
-    "last_check": 1798547108.560504,
-    "consecutive_failures": 4
+    "last_check": 1798583129.5062528,
+    "consecutive_failures": 5,
+    "excluded_until": 1798669529.5062528
   },
   "https://raw.githubusercontent.com/AirLinkVPN1/AirLinkVPN/refs/heads/main/rkn_white_list": {
-    "total_parsed": 4519,
+    "total_parsed": 4550,
     "total_alive": 3,
-    "last_check": 1798547108.560505,
-    "consecutive_failures": 4,
-    "last_success": 1785187958.2491775
+    "last_check": 1798583129.5064948,
+    "consecutive_failures": 5,
+    "last_success": 1785187958.2491775,
+    "excluded_until": 1798669529.5064948
   },
   "https://drive.usercontent.google.com/download?id=1Rl6jIlf2Ula__J9F9nRmCuE6RFdqMTgk&export=download&confirm=t": {
     "total_parsed": 2083,
     "total_alive": 0,
-    "last_check": 1798547108.560506,
-    "consecutive_failures": 4
+    "last_check": 1798583129.5066407,
+    "consecutive_failures": 5,
+    "excluded_until": 1798669529.5066407
   },
   "https://obwl.obprojects.lol/configs/selected.txt": {
     "total_parsed": 0,
     "total_alive": 0,
-    "last_check": 1798547108.5605073,
-    "consecutive_failures": 4
+    "last_check": 1798583129.5067828,
+    "consecutive_failures": 5,
+    "excluded_until": 1798669529.5067828
   },
   "https://obwl.obprojects.lol/configs/configs.txt": {
     "total_parsed": 0,
     "total_alive": 0,
-    "last_check": 1798547108.5605083,
-    "consecutive_failures": 4
+    "last_check": 1798583129.5068786,
+    "consecutive_failures": 5,
+    "excluded_until": 1798669529.5068786
   },
   "https://raw.githubusercontent.com/prominbro/sub/refs/heads/main/212.txt": {
-    "total_parsed": 10446,
+    "total_parsed": 10452,
     "total_alive": 240,
-    "last_check": 1798547108.560509,
-    "consecutive_failures": 4,
-    "last_success": 1787785778.6217148
+    "last_check": 1798583129.5071647,
+    "consecutive_failures": 5,
+    "last_success": 1787785778.6217148,
+    "excluded_until": 1798669529.5071647
   },
   "https://raw.githubusercontent.com/igareck/vpn-configs-for-russia/refs/heads/main/BLACK_VLESS_RUS.txt": {
-    "total_parsed": 2986,
+    "total_parsed": 2987,
     "total_alive": 37,
-    "last_check": 1798547108.5605106,
-    "consecutive_failures": 1,
+    "last_check": 1798583129.5072591,
+    "consecutive_failures": 2,
     "last_success": 1798316434.2479298
   },
   "https://github.com/AvenCores/goida-vpn-configs/raw/refs/heads/main/githubmirror/26.txt": {
     "total_parsed": 0,
     "total_alive": 0,
-    "last_check": 1798547108.5605133,
-    "consecutive_failures": 4
+    "last_check": 1798583129.507262,
+    "consecutive_failures": 5,
+    "excluded_until": 1798669529.507262
   },
   "https://gist.github.com/DestroyST6767/f00837ad379aa3272183fdaabcfd50da.txt": {
     "total_parsed": 0,
     "total_alive": 0,
-    "last_check": 1798547108.5605142,
-    "consecutive_failures": 4
+    "last_check": 1798583129.5073493,
+    "consecutive_failures": 5,
+    "excluded_until": 1798669529.5073493
   },
   "https://gist.github.com/DestroyST6767/50af50221ca1858ba2084efc0f524fbc.txt": {
     "total_parsed": 224,
     "total_alive": 0,
-    "last_check": 1798547108.560515,
-    "consecutive_failures": 4
+    "last_check": 1798583129.5074303,
+    "consecutive_failures": 5,
+    "excluded_until": 1798669529.5074303
   },
   "https://gitverse.ru/api/repos/bywarm/rser/raw/branch/master/merged.txt": {
     "total_parsed": 36802,
     "total_alive": 8,
-    "last_check": 1798547108.5605156,
-    "consecutive_failures": 4,
-    "last_success": 1797164071.8580344
+    "last_check": 1798583129.507582,
+    "consecutive_failures": 5,
+    "last_success": 1797164071.8580344,
+    "excluded_until": 1798669529.507582
   },
   "https://gitverse.ru/api/repos/bywarm/rser/raw/branch/master/selected.txt": {
     "total_parsed": 788,
     "total_alive": 0,
-    "last_check": 1798547108.5605168,
-    "consecutive_failures": 4
+    "last_check": 1798583129.507688,
+    "consecutive_failures": 5,
+    "excluded_until": 1798669529.507688
   }
 }
